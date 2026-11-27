@@ -83,8 +83,8 @@ export default function AboutPage() {
                 <p>
                   She started Nara Innovations to do something about it. The
                   company invests in and builds technology for legal and
-                  compliance work, shaped by people who have done that work
-                  themselves.
+                  compliance work, shaped by people who have seen that work up
+                  close.
                 </p>
               </div>
             </div>
