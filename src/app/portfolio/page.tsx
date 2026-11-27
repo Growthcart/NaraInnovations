@@ -52,13 +52,14 @@ export default function PortfolioPage() {
           <div className="pgrid two">
             <Card
               visual={<PortfolioList />}
-              title="Our next problems"
+              title="What we are building next"
               href="/news"
               cta="Read our news"
             >
               <p>
-                We are choosing our next problems carefully. When a new product
-                is ready, we will announce it on our News page.
+                We take our time deciding which problem to solve next, so that
+                every product we launch is worth using. When the next one is
+                ready, you will hear about it first on our News page.
               </p>
             </Card>
             <Card
