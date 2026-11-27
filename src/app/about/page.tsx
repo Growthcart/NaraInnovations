@@ -10,7 +10,7 @@ import { VideoHero } from "@/components/VideoHero";
 export const metadata: Metadata = pageMeta({
   title: "About Us: Meet Our Founder and CEO | Nara Innovations",
   description:
-    "Nara Innovations was founded by Meenakshi Nara, who brings her experience in the legal sector to investing in and building technology for legal work.",
+    "Nara Innovations was founded by Meenakshi Nara, who has worked closely with law firms in the UK and India and now invests in technology for legal work.",
   path: "/about",
 });
 
@@ -65,14 +65,15 @@ export default function AboutPage() {
               <p className="founder-role">Founder and CEO, {site.shortName}</p>
               <div className="copy">
                 <p>
-                  Meenakshi built her career in the legal sector. She knows
-                  what it is like to sit across the table from a client who is
-                  worried about a deadline, a form or a letter they do not
-                  fully understand, and she knows how much of a lawyer&rsquo;s
-                  day goes on paperwork rather than advice.
+                  Meenakshi has worked closely with the legal sector and with
+                  law firms in the UK and India. Working alongside lawyers and
+                  their clients, she saw how often people were worried about a
+                  deadline, a form or a letter they did not fully understand,
+                  and how much of a lawyer&rsquo;s day went on paperwork rather
+                  than advice.
                 </p>
                 <p>
-                  Over the years she kept seeing the same pattern. The rules
+                  In both countries she kept seeing the same pattern. The rules
                   were clear enough, and the people involved wanted to get
                   things right, yet the tools they relied on had not kept up.
                   Important dates lived in diaries. Records lived in
@@ -116,7 +117,7 @@ export default function AboutPage() {
             <div>
               <p className="label">From law to technology</p>
               <h2>
-                Experience in the legal sector decides what we build and how we
+                Years of working with law firms decide what we build and how we
                 build it.
               </h2>
             </div>
