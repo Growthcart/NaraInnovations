@@ -444,7 +444,7 @@ main{animation:fade .4s ease}
 .founder-photo figcaption span{font-size:12px;color:var(--grey-500);font-weight:600}
 .founder-text .label{margin-bottom:18px}
 .founder-text h2{font-size:clamp(32px,4vw,48px)}
-.founder-role{font-size:17px;font-weight:600;color:var(--coral);margin:12px 0 28px}
+.founder-role{font-size:17px;font-weight:600;color:var(--blue);margin:12px 0 28px}
 .founder-quote{margin:0 auto;max-width:880px;text-align:center}
 .founder-quote blockquote{margin:0}
 .founder-quote blockquote p{font-size:clamp(22px,2.6vw,32px);font-weight:300;line-height:1.4;letter-spacing:-.01em;color:#1F2430}
