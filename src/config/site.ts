@@ -16,6 +16,7 @@ export const site = {
 // `hint` is the short line shown under each title in the mobile menu.
 export const nav = [
   { href: "/", label: "Home", hint: "Back to the start" },
+  { href: "/about", label: "About", hint: "Our founder and story" },
   { href: "/vision", label: "Our vision", hint: "Why we build" },
   { href: "/portfolio", label: "Portfolio", hint: "Our products" },
   { href: "/news", label: "News", hint: "Company updates" },

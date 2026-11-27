@@ -9,6 +9,7 @@ import { Logo } from "./Logo";
 
 const rowIcons: Record<string, NavIconName> = {
   "/": "home",
+  "/about": "user",
   "/vision": "eye",
   "/portfolio": "briefcase",
   "/news": "newspaper",

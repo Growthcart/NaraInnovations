@@ -14,6 +14,7 @@ export function Footer() {
           <div>
             <h4>Company</h4>
             <ul>
+              <li><Link href="/about">About</Link></li>
               <li><Link href="/vision">Our vision</Link></li>
               <li><Link href="/portfolio">Portfolio</Link></li>
               <li><Link href="/news">News</Link></li>
