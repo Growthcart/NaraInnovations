@@ -19,7 +19,7 @@ const personJsonLd = {
   "@type": "Person",
   name: "Meenakshi Nara",
   jobTitle: "Founder and CEO",
-  image: `${site.url}/media/team/meenakshi-nara.jpg`,
+  image: `${site.url}/media/team/meenakshi-nara-founder.jpg`,
   worksFor: {
     "@type": "Organization",
     name: site.name,
@@ -46,10 +46,10 @@ export default function AboutPage() {
           <div className="founder">
             <figure className="founder-photo">
               <Image
-                src="/media/team/meenakshi-nara.jpg"
+                src="/media/team/meenakshi-nara-founder.jpg"
                 alt="Meenakshi Nara, Founder and CEO of Nara Innovations"
-                width={1200}
-                height={1500}
+                width={1087}
+                height={1359}
                 sizes="(max-width: 960px) 100vw, 480px"
                 fetchPriority="high"
               />
